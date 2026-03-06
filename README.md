@@ -22,16 +22,16 @@ This API provides basic blockchain functions. In order to make it closer to real
    - Secure session management
 
 2. **NFT Operations (ERC-721)**
-   - Minting kartu sebagai NFT
-   - Transfer kepemilikan
-   - Query metadata kartu
-   - Manajemen inventory
-   - Approval dan authorization
+   - Minting cards as NFT
+   - Transfer of ownership
+   - Query card metadata
+   - Inventory management
+   - Approval and authorization
 
 3. **Currency Management (ERC-20)**
    - Transfer token
    - Balance checking
-   - Approval untuk spending
+   - Approval for spending
 
 4. **Card Randomizer & Pack Opening**
    - Random card generation
